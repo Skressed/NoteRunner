@@ -42,6 +42,11 @@
 
 ## Запуск через Docker
 
+Установка зависимостей
+```bash
+npm install --legacy-peer-deps
+```
+
 ```bash
 docker-compose up
 ```
